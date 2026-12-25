@@ -1,22 +1,22 @@
 scheme,label,group,period,start,end,days,total_return,btc_return_same_window,excess_vs_btc,ann_volatility,sharpe_rf0,max_drawdown,turnover_ann,cost_drag
-basket_ex_btc,Amsig Basket (ex-BTC),official,full,2026-01-01,2026-12-23,356,-0.2291,-0.4516,0.2226,0.5804,-0.17,-0.5066,0.0,-0.0
+basket_ex_btc,Amsig Basket (ex-BTC),official,full,2026-01-01,2026-12-24,357,-0.2344,-0.4633,0.2289,0.5796,-0.18,-0.5066,0.0,-0.0
 basket_ex_btc,Amsig Basket (ex-BTC),official,backtest,2026-01-01,2026-10-09,281,0.2252,-0.0672,0.2925,0.5622,0.75,-0.3691,0.0,-0.0
-basket_ex_btc,Amsig Basket (ex-BTC),official,live,2026-10-09,2026-12-23,75,-0.3708,-0.4121,0.0413,0.6378,-3.2,-0.4832,0.0,-0.0
-basket_with_btc,Amsig Basket + BTC,official,full,2026-01-01,2026-12-23,356,-0.2493,-0.4516,0.2024,0.5659,-0.23,-0.506,0.0,-0.0
+basket_ex_btc,Amsig Basket (ex-BTC),official,live,2026-10-09,2026-12-24,76,-0.3751,-0.4246,0.0495,0.6335,-3.23,-0.4832,0.0,-0.0
+basket_with_btc,Amsig Basket + BTC,official,full,2026-01-01,2026-12-24,357,-0.2552,-0.4633,0.2081,0.5652,-0.25,-0.506,0.0,-0.0
 basket_with_btc,Amsig Basket + BTC,official,backtest,2026-01-01,2026-10-09,281,0.1986,-0.0672,0.2659,0.5458,0.7,-0.3634,0.0,-0.0
-basket_with_btc,Amsig Basket + BTC,official,live,2026-10-09,2026-12-23,75,-0.3737,-0.4121,0.0384,0.6292,-3.29,-0.4834,0.0,-0.0
-bench_btc,BTC only,benchmark,full,2026-01-01,2026-12-23,356,-0.4516,-0.4516,0.0,0.4982,-0.98,-0.5558,0.0,-0.0
+basket_with_btc,Amsig Basket + BTC,official,live,2026-10-09,2026-12-24,76,-0.3786,-0.4246,0.046,0.625,-3.33,-0.4834,0.0,-0.0
+bench_btc,BTC only,benchmark,full,2026-01-01,2026-12-24,357,-0.4633,-0.4633,0.0,0.4979,-1.03,-0.5558,0.0,-0.0
 bench_btc,BTC only,benchmark,backtest,2026-01-01,2026-10-09,281,-0.0672,-0.0672,-0.0,0.4555,0.03,-0.3956,0.0,-0.0
-bench_btc,BTC only,benchmark,live,2026-10-09,2026-12-23,75,-0.4121,-0.4121,0.0,0.627,-3.79,-0.4881,0.0,-0.0
-bench_eth,ETH only,benchmark,full,2026-01-01,2026-12-23,356,-0.4794,-0.4516,-0.0277,0.6266,-0.75,-0.6036,0.0,-0.0
+bench_btc,BTC only,benchmark,live,2026-10-09,2026-12-24,76,-0.4246,-0.4246,0.0,0.6237,-3.92,-0.4881,0.0,-0.0
+bench_eth,ETH only,benchmark,full,2026-01-01,2026-12-24,357,-0.4867,-0.4633,-0.0235,0.6259,-0.78,-0.6036,0.0,-0.0
 bench_eth,ETH only,benchmark,backtest,2026-01-01,2026-10-09,281,-0.1674,-0.0672,-0.1002,0.6205,-0.08,-0.5328,0.0,-0.0
-bench_eth,ETH only,benchmark,live,2026-10-09,2026-12-23,75,-0.3747,-0.4121,0.0374,0.6465,-3.2,-0.4759,0.0,-0.0
-lab_ex_btc_monthly,"Lab: ex-BTC, equal weight, monthly rebalance",lab,full,2026-01-01,2026-12-23,356,-0.282,-0.4516,0.1697,0.5906,-0.28,-0.5405,1.3422,-0.0018
+bench_eth,ETH only,benchmark,live,2026-10-09,2026-12-24,76,-0.3835,-0.4246,0.041,0.6425,-3.28,-0.4759,0.0,-0.0
+lab_ex_btc_monthly,"Lab: ex-BTC, equal weight, monthly rebalance",lab,full,2026-01-01,2026-12-24,357,-0.289,-0.4633,0.1742,0.5899,-0.29,-0.5405,1.3392,-0.0018
 lab_ex_btc_monthly,"Lab: ex-BTC, equal weight, monthly rebalance",lab,backtest,2026-01-01,2026-10-09,281,0.2307,-0.0672,0.298,0.5647,0.76,-0.3868,1.4054,-0.0015
-lab_ex_btc_monthly,"Lab: ex-BTC, equal weight, monthly rebalance",lab,live,2026-10-09,2026-12-23,75,-0.4166,-0.4121,-0.0045,0.6704,-3.56,-0.5221,1.1046,-0.0003
-lab_ex_btc_mcap_capped,"Lab: ex-BTC, market-cap weight, 25% cap, quarterly rebalance",lab,full,2026-01-01,2026-12-23,356,-0.2448,-0.4516,0.2069,0.5261,-0.28,-0.4773,0.3314,-0.0004
+lab_ex_btc_monthly,"Lab: ex-BTC, equal weight, monthly rebalance",lab,live,2026-10-09,2026-12-24,76,-0.4223,-0.4246,0.0022,0.6659,-3.6,-0.5221,1.0934,-0.0003
+lab_ex_btc_mcap_capped,"Lab: ex-BTC, market-cap weight, 25% cap, quarterly rebalance",lab,full,2026-01-01,2026-12-24,357,-0.2543,-0.4633,0.2089,0.5255,-0.31,-0.4773,0.3307,-0.0004
 lab_ex_btc_mcap_capped,"Lab: ex-BTC, market-cap weight, 25% cap, quarterly rebalance",lab,backtest,2026-01-01,2026-10-09,281,0.1409,-0.0672,0.2082,0.5047,0.59,-0.3598,0.4207,-0.0004
-lab_ex_btc_mcap_capped,"Lab: ex-BTC, market-cap weight, 25% cap, quarterly rebalance",lab,live,2026-10-09,2026-12-23,75,-0.338,-0.4121,0.0741,0.595,-3.06,-0.4487,0.0,-0.0
-lab_conviction_example,"Lab: conviction weights (example, edit me)",lab,full,2026-01-01,2026-12-23,356,-0.236,-0.4516,0.2156,0.574,-0.19,-0.4947,0.0,-0.0
+lab_ex_btc_mcap_capped,"Lab: ex-BTC, market-cap weight, 25% cap, quarterly rebalance",lab,live,2026-10-09,2026-12-24,76,-0.3464,-0.4246,0.0781,0.5913,-3.14,-0.4487,0.0,-0.0
+lab_conviction_example,"Lab: conviction weights (example, edit me)",lab,full,2026-01-01,2026-12-24,357,-0.2432,-0.4633,0.2201,0.5733,-0.21,-0.4947,0.0,-0.0
 lab_conviction_example,"Lab: conviction weights (example, edit me)",lab,backtest,2026-01-01,2026-10-09,281,0.1942,-0.0672,0.2615,0.5587,0.69,-0.3543,0.0,-0.0
-lab_conviction_example,"Lab: conviction weights (example, edit me)",lab,live,2026-10-09,2026-12-23,75,-0.3603,-0.4121,0.0518,0.6224,-3.17,-0.4684,0.0,-0.0
+lab_conviction_example,"Lab: conviction weights (example, edit me)",lab,live,2026-10-09,2026-12-24,76,-0.3663,-0.4246,0.0583,0.6183,-3.22,-0.4684,0.0,-0.0
